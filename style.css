@@ -1,0 +1,372 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+
+body{
+    width:390px;
+    padding:18px;
+    background:#ffffff;
+    color:#1e293b;
+    font-family:'Inter',sans-serif;
+}
+
+label{
+    display:block;
+    margin-top:14px;
+    margin-bottom:6px;
+
+    font-family:"Poppins",sans-serif;
+    font-size:13px;
+    font-weight:500;
+
+    color:#0f0f0f;
+}
+
+/* Inputs */
+
+input,
+textarea,
+select{
+
+    width:100%;
+
+    padding:11px 12px;
+
+    border:1px solid #d8dee8;
+
+    border-radius:10px;
+
+    background:#fafafa;
+
+    outline:none;
+
+    font-size:13px;
+
+    font-family:"Inter",sans-serif;
+
+    color:#111827;
+
+    transition:.25s;
+}
+
+/* Placeholder */
+
+input::placeholder,
+textarea::placeholder{
+
+    color:#9ca3af;
+
+}
+
+/* Hover */
+
+input:hover,
+textarea:hover,
+select:hover{
+
+    border-color:#01070e;
+
+}
+
+/* Focus */
+
+input:focus,
+textarea:focus,
+select:focus{
+
+    background:#fff;
+
+    border-color:#000104;
+
+
+}
+
+/* Readonly */
+
+input[readonly]{
+
+    background:#eef2f7;
+
+    color:#64748b;
+
+}
+
+/* Textarea */
+
+textarea{
+
+    resize:none;
+
+    min-height:70px;
+
+    max-height:70px;
+
+}
+
+/* Dropdown */
+
+select{
+
+    cursor:pointer;
+
+}
+
+/* Two Column */
+
+.row{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+.field{
+
+    flex:1;
+
+}
+
+/* Hide Screen Size */
+
+#screenSizeField{
+
+    display:none;
+
+}
+
+/* Button */
+
+button{
+
+    width:100%;
+
+    margin-top:20px;
+
+    padding:13px;
+
+    border:none;
+
+    border-radius:10px;
+
+       background:#0b0000;
+
+    color:#ffffff;
+
+    font-family:"Poppins",sans-serif;
+
+    font-size:14px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+button:hover{
+
+    background:#0b0000;
+
+}
+
+button:active{
+
+    transform:scale(.98);
+
+}
+
+button:disabled{
+
+    background:#cbd5e1;
+
+    color:#64748b;
+
+    cursor:not-allowed;
+
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+
+    width:6px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eef2f7;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#00080c;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#64748b;
+
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Image Wrapper */
+.logo-wave {
+    position: relative;
+    width: 41px;
+    height: 41px;
+}
+
+/* Dono images ek dusre ke upar */
+.logo-wave img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 41px;
+    height: 41px;
+}
+
+/* Background image */
+.logo1 {
+    opacity: 0.7;
+}
+
+/* Animated image */
+.logo2 {
+    animation: waves 5s ease-in-out infinite;
+}
+
+/* Text */
+.bug-text {
+    font-size: 27px;
+    font-weight: 600;
+    color: #0a0a09;
+}
+
+/* Wave Animation */
+@keyframes waves {
+    0%,
+    100% {
+        clip-path: polygon(
+            0% 45%,
+            16% 44%,
+            33% 50%,
+            54% 60%,
+            70% 61%,
+            84% 59%,
+            100% 52%,
+            100% 100%,
+            0% 100%
+        );
+    }
+
+    50% {
+        clip-path: polygon(
+            0% 60%,
+            15% 65%,
+            34% 66%,
+            51% 62%,
+            67% 50%,
+            84% 45%,
+            100% 46%,
+            100% 100%,
+            0% 100%
+        );
+    }
+}
+
+/* 1. Sabhi select elements par arrow hataana, padding dena aur custom arrow lagana */
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  
+  /* Right padding taaki text aur arrow ke beech space rahe */
+  padding-right: 35px !important; 
+  
+  /* Custom Arrow Icon aur uska color change karne ke liye (Yahan %2300b4d8 ki jagah apna color code dalein) */
+  background-image: url("data:image/svg+xml;utf8,<svg fill='%3d5a' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  
+  /* Arrow ko right se kitna andar lana hai */
+  background-position: right 12px center; 
+}
+
+/* 2. Dropdown select box ko khud rounded corners dene ke liye */
+select {
+  border-radius: 8px; /* Yahan apne design ke hisaab se radius kam/zyada kar sakte hain */
+}
+
+/* 3. Jo dropdown options ka box khulta hai use round karne ke liye */
+select option {
+  border-radius: 90px !important;
+  padding: 8px;
+}
+
+/* ============================= */
+/* Toast Notification */
+/* ============================= */
+
+#toast {
+    position: fixed;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%) translateY(-20px);
+    min-width: 280px;
+    max-width: 350px;
+    padding: 13px 18px;
+    border-radius: 12px;
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+    opacity: 0;
+    visibility: hidden;
+    transition: all .3s ease;
+    z-index: 99999;
+    text-align: center;
+}
+
+/* Show Toast */
+#toast.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* Toast Types (Matching Image Style: Light soft background, darker readable text, matching subtle border) */
+
+#toast.success {
+    background: #edf7ed;
+    color: #1e4620;
+    border: 1px solid #c8e6c9;
+    box-shadow: 0 8px 25px rgba(46, 125, 50, 0.08);
+}
+
+#toast.error {
+    background: #fdecea;
+    color: #5c1d1a;
+    border: 1px solid #f5c6cb;
+    box-shadow: 0 8px 25px rgba(217, 48, 37, 0.08);
+}

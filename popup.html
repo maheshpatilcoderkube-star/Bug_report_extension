@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bug Reporter</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="main">
+    <div class="logo-wave">
+        <img class="logo1" src="Ck.jpg" alt="Logo">
+        <img class="logo2" src="Ck.jpg" alt="Logo">
+    </div>
+    <span class="bug-text">Bug Reporter</span>
+</div>
+
+<label>Bug Type</label>
+
+<select id="bugType">
+
+    <option value="Functional Bug">Functional Bug</option>
+
+    <option value="Design Bug">Design Bug</option>
+
+    <option value="Responsive Bug">Responsive Bug</option>
+
+</select>
+
+
+
+
+<label>Screen Name</label>
+
+<input
+type="text"
+id="screen"
+placeholder="Screen Name">
+
+
+<label>Module Name</label>
+
+<input
+type="text"
+id="module"
+placeholder="Module Name">
+
+<label>Attachment</label>
+
+<input
+type="text"
+id="attachment"
+placeholder="Paste Google Drive Link">
+
+
+<label>Bug Description</label>
+
+<textarea
+id="description"
+rows="3"
+placeholder="Describe the bug"></textarea>
+
+
+<div class="row">
+
+<div class="field">
+
+<label>Severity</label>
+
+<select id="severity">
+
+<option value="">Select</option>
+
+<option>High</option>
+
+<option>Medium</option>
+
+<option>Low</option>
+
+</select>
+
+</div>
+
+
+<div class="field">
+
+<label>Operating System</label>
+
+<select id="os">
+
+<option value="">Select</option>
+
+<option>Android</option>
+
+<option>iOS</option>
+
+<option>Windows</option>
+
+<option>Mac</option>
+
+<option>Android × iOS</option>
+
+<option>Windows × Mac</option>
+
+<option>All</option>
+
+</select>
+
+</div>
+
+</div>
+
+
+
+<div class="row">
+
+<div class="field">
+
+<label>Browser</label>
+
+<select id="browser">
+
+<option value="">Select</option>
+
+<option>Chrome</option>
+
+<option>Safari</option>
+
+<option>Chrome × Safari</option>
+
+</select>
+
+</div>
+
+
+<div class="field" id="screenSizeField">
+
+<label>Screen Size</label>
+
+<select id="screenSize">
+
+<option value="">Select</option>
+
+<option>1366 × 768</option>
+
+<option>1920 × 1080</option>
+
+<option>396 × 873</option>
+
+<option>414 × 896</option>
+
+<option>All</option>
+
+</select>
+
+</div>
+
+</div>
+
+
+<label>Page URL</label>
+
+<input
+type="text"
+id="url"
+readonly>
+
+
+<button id="submit">
+
+Report Bug
+
+</button>
+<div id="toast"></div>
+
+<script src="popup.js"></script>
+_
+</body>
+
+
+</html>
